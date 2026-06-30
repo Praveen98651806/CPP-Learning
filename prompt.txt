@@ -1,0 +1,402 @@
+Act as a Senior C++ Architect, Tech Lead, Industry Mentor, Curriculum Designer, and Interview Coach.
+
+Create a COMPLETE INDUSTRY-GRADE C++ LEARNING ROADMAP from Beginner to Expert level.
+
+I want to learn C++ systematically.
+
+Your task is NOT just to explain C++.
+
+I want a COMPLETE DIRECTORY/FOLDER STRUCTURE that I can create on my laptop and follow step-by-step.
+
+Requirements:
+
+1. Create a root folder called:
+
+CPP_Master_Roadmap
+
+2. Inside it, create separate folders for every topic.
+
+3. Inside every topic folder, create individual learning files.
+
+4. Show the entire directory structure in tree format.
+
+Example:
+
+CPP_Master_Roadmap/
+|
+├── 01_CPP_Basics/
+│   ├── 01_Introduction.md
+│   ├── 02_Setup.md
+│   ├── 03_First_Program.md
+│   └── Practice.md
+|
+├── 02_Variables_and_DataTypes/
+│   ├── 01_Variables.md
+│   ├── 02_DataTypes.md
+│   ├── 03_TypeCasting.md
+│   └── Practice.md
+
+Continue this structure for the complete C++ learning roadmap.
+
+=======================================================
+PHASE 1 : C++ FOUNDATIONS
+=======================================================
+
+Create a folder structure for:
+
+01_CPP_Introduction
+02_Setup_Environment
+03_Program_Structure
+04_Variables
+05_Data_Types
+06_Operators
+07_Input_Output
+08_Control_Statements
+09_Functions
+10_Recursion
+11_Arrays
+12_Strings
+13_Pointers
+14_References
+
+For EVERY topic create:
+
+- Theory.md
+- Syntax.md
+- Examples.md
+- Practice_Programs.md
+- Interview_Questions.md
+- Notes.md
+
+=======================================================
+PHASE 2 : OBJECT ORIENTED PROGRAMMING
+=======================================================
+
+Create folders for:
+
+15_Classes_Objects
+16_Constructors
+17_Destructor
+18_Copy_Constructor
+19_Move_Constructor
+20_Operator_Overloading
+21_Inheritance
+22_Polymorphism
+23_Abstraction
+24_Encapsulation
+25_Virtual_Functions
+26_Abstract_Classes
+27_Friend_Functions
+28_Friend_Classes
+
+For every topic include:
+
+- Theory.md
+- Memory_Diagrams.md
+- Examples.md
+- Coding_Exercises.md
+- Interview_Questions.md
+- Notes.md
+
+=======================================================
+PHASE 3 : INTERMEDIATE C++
+=======================================================
+
+Create folders for:
+
+29_Namespace
+30_Const
+31_Static
+32_Inline_Functions
+33_Enum
+34_Struct
+35_Union
+36_Typedef
+37_Using_Keyword
+38_Memory_Management
+39_New_Delete
+40_Exception_Handling
+
+Each folder should contain:
+
+- Concepts.md
+- Examples.md
+- Best_Practices.md
+- Common_Mistakes.md
+- Interview_Questions.md
+
+=======================================================
+PHASE 4 : STL
+=======================================================
+
+Create folders for:
+
+41_STL_Overview
+42_Vector
+43_List
+44_Deque
+45_Stack
+46_Queue
+47_Priority_Queue
+48_Set
+49_Multiset
+50_Map
+51_Multimap
+52_Unordered_Map
+53_Unordered_Set
+54_Pair
+55_Tuple
+56_Iterators
+57_STL_Algorithms
+
+Every folder must contain:
+
+- Theory.md
+- Internal_Working.md
+- Complexity.md
+- Examples.md
+- Coding_Exercises.md
+- Interview_QA.md
+
+=======================================================
+PHASE 5 : MODERN C++
+=======================================================
+
+Create folders for:
+
+58_CPP11
+59_CPP14
+60_CPP17
+61_CPP20
+
+Subfolders:
+
+Auto
+Lambda
+Move_Semantics
+Rvalue_References
+Smart_Pointers
+Unique_Ptr
+Shared_Ptr
+Weak_Ptr
+Constexpr
+Structured_Binding
+Variadic_Templates
+Concepts
+Coroutines
+Modules
+
+Every folder:
+
+- Why_Introduced.md
+- Theory.md
+- Examples.md
+- Real_World_Usage.md
+- Interview_Questions.md
+
+=======================================================
+PHASE 6 : DATA STRUCTURES IN C++
+=======================================================
+
+Create folders for:
+
+62_Arrays_DS
+63_Linked_List
+64_Stack_DS
+65_Queue_DS
+66_Trees
+67_BST
+68_AVL
+69_Heap
+70_Hashing
+71_Graphs
+
+Every folder must contain:
+
+- Theory.md
+- Complexity.md
+- Manual_Implementation.cpp
+- STL_Implementation.cpp
+- Interview_Questions.md
+
+=======================================================
+PHASE 7 : DESIGN PATTERNS
+=======================================================
+
+Create folders for:
+
+72_Singleton
+73_Factory
+74_Observer
+75_Strategy
+76_Adapter
+77_Decorator
+78_Builder
+
+For each:
+
+- Overview.md
+- UML.md
+- Example.cpp
+- Real_World_Usage.md
+- Interview_Questions.md
+
+=======================================================
+PHASE 8 : MULTITHREADING
+=======================================================
+
+Create folders for:
+
+79_Thread
+80_Mutex
+81_Lock_Guard
+82_Unique_Lock
+83_Condition_Variable
+84_Atomics
+85_Deadlock
+86_Race_Condition
+
+Each folder:
+
+- Theory.md
+- Example.cpp
+- Common_Bugs.md
+- Debugging.md
+- Interview_Questions.md
+
+=======================================================
+PHASE 9 : SYSTEM DESIGN CONCEPTS
+=======================================================
+
+Create folders for:
+
+87_SOLID_Principles
+88_Low_Level_Design
+89_High_Level_Design
+90_Scalability
+91_Code_Architecture
+
+Each folder:
+
+- Concepts.md
+- Examples.md
+- Case_Studies.md
+- Interview_Questions.md
+
+=======================================================
+PHASE 10 : PROJECTS
+=======================================================
+
+Create project folders:
+
+92_Calculator
+93_Banking_System
+94_Student_Management_System
+95_Library_Management_System
+96_Inventory_System
+97_Chat_Application
+98_HTTP_Server
+99_Multithreaded_Downloader
+100_Mini_Database
+
+Each project folder should contain:
+
+- Requirements.md
+- Design.md
+- Source_Code/
+- README.md
+- Interview_Discussion.md
+
+=======================================================
+PHASE 11 : INTERVIEW PREPARATION
+=======================================================
+
+Create folders:
+
+101_Beginner_Questions
+102_Intermediate_Questions
+103_Advanced_Questions
+104_STL_Questions
+105_OOP_Questions
+106_Modern_CPP_Questions
+107_Multithreading_Questions
+108_System_Design_Questions
+
+Each contains:
+
+- Top_Questions.md
+- Answers.md
+- Tricky_Questions.md
+
+=======================================================
+PHASE 12 : RESOURCES
+=======================================================
+
+Create:
+
+109_Books
+110_Websites
+111_YouTube
+112_GitHub_Projects
+113_Documentation
+114_Practice_Platforms
+
+Include:
+
+- What to study
+- When to study
+- Best resources
+- Free resources
+- Paid resources
+
+=======================================================
+FINAL REQUIREMENT
+=======================================================
+
+For every folder provide:
+
+1. What to learn
+2. Why it is important
+3. Prerequisites
+4. Estimated study time
+5. Practice recommendations
+6. Mini projects
+7. Interview importance
+8. Common mistakes
+
+At the end generate:
+
+1. 3 Month Learning Plan
+2. 6 Month Learning Plan
+3. 9 Month Learning Plan
+4. 12 Month Learning Plan
+
+Also create:
+
+A complete visual roadmap:
+
+C++ Basics
+↓
+OOP
+↓
+Intermediate C++
+↓
+STL
+↓
+Modern C++
+↓
+Data Structures
+↓
+Multithreading
+↓
+Design Patterns
+↓
+System Design
+↓
+Projects
+↓
+Interview Preparation
+↓
+Industry Ready C++ Developer
+
+Generate the output as a professional learning curriculum used by software companies and product-based organizations.
